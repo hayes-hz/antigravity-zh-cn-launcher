@@ -1,0 +1,7 @@
+*.log
+launcher-state.json
+status.txt
+backup/
+node_modules/
+.DS_Store
+Thumbs.db
